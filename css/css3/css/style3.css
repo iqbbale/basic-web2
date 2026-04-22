@@ -1,0 +1,16 @@
+div{
+    box-sizing: border-box;
+}
+
+div{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    margin: 20px auto;
+    /* padding tidak punya auto */
+    padding: 50px;
+    /* border = ketebalan, style, color */
+    /* style dalam border = ada 4 macam : solid, dotted, dashed, double */
+    border: 5px double black;
+    overflow: auto;
+}

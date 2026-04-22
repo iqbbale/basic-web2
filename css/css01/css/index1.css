@@ -1,0 +1,36 @@
+body {
+  font: italic normal bold 16px/18px helvetica, arial, sans-serif;
+}
+/* italic di body => font-style, normal => font-variant, bold =>  font-weight, 16px => font-size, 18px=> line-height, helvetica - samserif => font-family  */
+h1 {
+  /* font-family untuk mengatur fontnya mau apa */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  /* font size untuk mengatur besar kecilnya */
+  font-size: 100px;
+  /* font-variant untuk mengatur huruf yang ada di dalmanya seperti misal hello word H nya tinggi sedangnya selanjutnya kecil */
+  font-variant: small-caps;
+  /* font-style itu maksutnya gaya fontnya bagaimana seperti ini font-style italic berati bergaya italic miring */
+  font-style: italic;
+  /* text-decoration jika ingin menambah garis atau untuk menghilangkan garis */
+  text-decoration: line-through;
+}
+
+a {
+  /* seperti ini maka garis bawanya hilang */
+  text-decoration: none;
+}
+
+p {
+  /* line-height itu untuk space atas setiap text */
+  line-height: 50px;
+  /* text align itu untuk mengatur kanan kiri tengah atau bisa full kanan kiri pakai justify */
+  text-align: justify;
+  /* text-indent itu untuk mengatur jarak kiri berapa */
+  text-indent: 100px;
+  /* text transfrom gunanya untuk mengatur textnya mau bagaimana */
+  text-transform:capitalize;
+  /* letter-spacing untuk mengatur jarak setiap huruf*/
+  letter-spacing: 10px;
+  /* word-spacing gunanya untuk mengatur setiap spasi word / kata */
+  word-spacing: 10px;
+}

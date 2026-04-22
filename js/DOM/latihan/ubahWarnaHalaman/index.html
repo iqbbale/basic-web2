@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Main Warna</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        text-align: center;
+        margin: 50px auto;
+      }
+      .ubahWrna {
+        background-color: lightgreen;
+        transition: 1s;
+      }
+      .btnWrna:hover {
+        transform: translate(35deg);
+      }
+      .biru-muda {
+        background-color: aqua;
+      }
+      .kotak {
+        width: 25px;
+        height: 25px;
+        margin: auto;
+      }
+      .merah {
+        background-color: rebeccapurple;
+      }
+      .hijau {
+        background-color: lightgreen;
+      }
+      .biru {
+        background-color: rgb(128, 208, 234);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Bermain Dengan Warna</h1>
+    <button class="ubahWrna" id="tUbahWarna">Click Here</button>
+    <br /><br />
+    <div class="kotak merah"></div>
+    <input type="range" name="sMerah" min="0" max="255" />
+    <div class="kotak hijau"></div>
+    <input type="range" name="sHijau" min="0" max="255" />
+    <div class="kotak biru"></div>
+    <input type="range" name="sBiru" min="0" max="255" />
+    <script src="script1.js"></script>
+  </body>
+</html>

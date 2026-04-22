@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 
+        scale(angka), scaleX(angka),scaleY(angka)
+        rotate(deg), rotateX(deg),rotateY(deg)
+        translate(px), translateX(px), translateY(px)
+        */
+      .kotak {
+        width: 200px;
+        height: 200px;
+        background: linear-gradient(rgba(300, 20, 20, 0.2));
+        margin: 50px auto;
+        transition: 1s;
+      }
+      .kotak:hover {
+        /* transform: scale(1.5, 3); */
+        /* transform: rotate(180deg) rotateY(-180deg) rotateX(180deg); */
+        transform: skewY(-30deg);
+        /* transform: translate(50px, 300px); */
+      }
+      p:first-of-type {
+        text-align: justify;
+        color: rgb(75, 255, 255);
+      }
+      p:last-of-type{
+        color: aquamarine;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kotak"></div>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto ut vero
+      architecto illo, voluptas eaque odio laudantium magni odit accusamus nemo
+      incidunt, dolores tenetur illum accusantium quo rerum alias nesciunt.
+    </p>
+    <p>
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur fugiat
+      aspernatur vel explicabo, rerum vero natus! Error voluptate fugit animi
+      praesentium. Culpa dolore recusandae non iusto reprehenderit, vero aliquam
+      itaque.
+    </p>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nama": "uhuhu",
+    "nim": "e41253039",
+    "jurusan": "teknik-informatika"
+  },
+  {
+    "id": 2,
+    "nama": "ehehe",
+    "kekayaan": "bilionarie",
+    "company": "AIT"
+  },
+  {
+    "id": 3,
+    "nama": "buala",
+    "perkerjaan": "trader",
+    "umur": 18
+  }
+]

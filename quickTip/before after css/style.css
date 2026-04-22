@@ -1,0 +1,123 @@
+/* befor dan after adalah psudo element yang menambahkan content baru sebelum dan sesudah */
+/* psudo element adalah bagian dari sebuah element */
+/* di dalam content ::before ::after bole ada = content : "string", content : url(),content : "",content : counter(item) */
+/* :: versi baru, ini untuk membedakan mana yang element mana yang selector */
+
+/* div::after {
+  content: " world";
+}
+
+div::before{
+    content:"haii, ";
+} */
+
+/* div {
+  height: 100px;
+  width: 100px;
+  background-color: lawngreen;
+  position: relative;
+  margin: 20px auto;
+}
+div::before,
+div::after {
+  content: "";
+  width: 30px;
+  height: 30px;
+  position: absolute;
+}
+
+div::before {
+  top: -15px;
+  left: -15px;
+  background-color: salmon;
+}
+div::after {
+  right: -15px;
+  bottom: -15px;
+  background-color: lightgreen;
+} */
+
+/* 
+h1::before {
+  content: "";
+  display: block;
+  background-image: url(black\ vintage\ newspaper\ birthday\ party\ poster.png);
+  background-size: 20px;
+  width: 20px;
+  height: 20px;
+  float: left;
+  margin: 8px 5px 0 0;
+} */
+
+/* * {
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: #000;
+}
+
+a::after {
+  content: " /";
+}
+a:first-child::before {
+  content: " :: ";
+}
+a:last-child::after {
+  content: "";
+} */
+
+
+/* blockquote {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 50px;
+  line-height: 1.4em;
+  position: relative;
+}
+
+blockquote::before,
+blockquote::after {
+    content: open-quote;
+    font-size: 60px;
+    color: #999;
+    line-height: 0;
+    position: relative;
+    top:20px;
+}
+
+blockquote::after{
+    content: close-quote;
+} */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+  float: left;
+  width: 170px;
+}
+div {
+  float: left;
+  width: 200px;
+  background-color: #727272;
+  padding: 10px;
+  border-radius: 6px;
+  color: #fff;
+  position: relative;
+  font-size: 12px;
+  line-height: 20px;
+}
+div::before {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-right: 12px solid #727272;
+  position: absolute;
+  top: 16px;
+  left: -12px;
+}

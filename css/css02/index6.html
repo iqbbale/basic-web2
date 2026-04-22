@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>vender-prefix</title>
+    <style>
+      body {
+        text-align: center;
+      }
+      /* filter
+      blur(px), brightness(angka | %), contrast(angka | %), saturate (angka | %), grayscale (angka | %), sepia(angka |%), hue-rotate(deg),
+      invert(angka | %), opacity(angka | %), drop-shadow(sama seperti box-shadow) */
+      img {
+        /* -webkit-filter: grayscale(); */
+        height: 300px;
+        width: 250px;
+        /* kelebihan filter: box-shadow disini mengasi setiap bayangan yang ada */
+        filter: drop-shadow(0 0 20px rgb(0, 255, 0)), blur(10px);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+    -webkit- (chrome, safari, opera), -moz-(firefox) , -ms-(internet eksploler), -o- (opera) -->
+    <img
+      src="img/Gambar WhatsApp 2025-11-08 pukul 10.19.47_a59e87bd.jpg"
+      alt=""
+    />
+  </body>
+</html>

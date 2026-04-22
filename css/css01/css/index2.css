@@ -1,0 +1,12 @@
+body{
+    background-color: rebeccapurple;
+    background-image: url(img/bwi.jpg);
+    /* background repeat untuk menimpah backgorund color asli */
+    background-repeat:no-repeat;
+    /* jika pakai backgorund non repeat bisa kita bisa memakai ini backgorund-position*/
+    background-position: bottom center;
+    /* top left right center */
+    /* repeat ada 3 repeat x / y , non repeat atas tidak di ulang */
+    background: white url(img/bwi.jpg) no-repeat top right;
+    /* kita bisa mengabungkan seperti di style text */
+}

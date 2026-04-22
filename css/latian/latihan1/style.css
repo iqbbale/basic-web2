@@ -1,0 +1,78 @@
+body {
+  font: 16px/28px arial, sans-serif;
+  background-image: url(img/fancy-cushion.webp);
+  color: #333;
+}
+
+.container {
+  width: 800px;
+  margin: auto;
+  background-color: #fff;
+}
+
+.header {
+  padding-bottom: 10px;
+}
+
+.header .judul {
+  padding-top: 30px;
+  padding-left: 30px;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.header ul li {
+  display: inline-block;
+  margin-top: 20px;
+  margin-right: 5px;
+}
+
+.header a {
+  text-decoration: none;
+  color: salmon;
+  padding: 3px;
+  transition: .5s;
+}
+
+.header a:hover {
+  background-color: rgb(251, 255, 0);
+  color: black;
+}
+
+.hero {
+  height: 280px;
+  background-image: url(img/rich.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 0 -400px;
+  border-bottom: 5px solid lightskyblue;
+  border-top: 5px double salmon;
+}
+
+.content {
+  padding: 20px;
+}
+.content h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+.content .penulis a{
+  font-size: 11px;
+  margin-top: -20px;
+}
+
+.content p {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.footer {
+  background-color: #333;
+  padding: 3px;
+}
+
+.footer .copy {
+  color: #eaeaea;
+  text-align: center;
+  font-size: 12px;
+}

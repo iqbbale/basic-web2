@@ -1,0 +1,12 @@
+/* materi target */
+.p1:target {
+  background-color: aqua;
+}
+.p2:target {
+  background-color: aquamarine;
+}
+.p3:target {
+  background-color: blueviolet;
+}
+
+
